@@ -1,0 +1,19 @@
+{
+  "name": "weibo-cleaner",
+  "version": "1.0.0",
+  "main": "weibo-batch-delete.user.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "weibo",
+    "userscript",
+    "tampermonkey"
+  ],
+  "author": "flyflyfish",
+  "license": "MIT",
+  "description": "在 weibo.cn 上批量删除自己发布的微博的油猴用户脚本",
+  "dependencies": {
+    "jsdom": "^27.0.1"
+  }
+}
